@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "Chicken Burger"
+    },
+    {
+        "id": 2,
+        "name": "Beef Burger"
+    },
+    {
+        "id": 3,
+        "name": "Chicken Sandwich"
+    },
+    {
+        "id": 4,
+        "name": "Veg Burger"
+    },
+    {
+        "id": 5,
+        "name": "French Fries"
+    },
+    {
+        "id": 6,
+        "name": "Coke"
+    },
+    {
+        "id": 7,
+        "name": "Sprite"
+    }
+]
